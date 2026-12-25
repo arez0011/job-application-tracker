@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  color: #222;
+}
+
+main {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+form input {
+  flex: 1 1 140px;
+}
+
+button {
+  background: #1f3864;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button.delete {
+  background: #b3261e;
+}
+
+.filter {
+  margin-bottom: 12px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border-left: 6px solid #888;
+}
+
+li span {
+  flex: 1;
+}
+
+li.status-applied   { border-left-color: #1f6feb; }
+li.status-interview { border-left-color: #d89b00; }
+li.status-rejected  { border-left-color: #b3261e; }
+li.status-offer     { border-left-color: #2e7d32; }
