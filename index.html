@@ -4,24 +4,40 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Job Application Tracker</h1>
+  <main>
+    <h1>Job Application Tracker</h1>
 
-  <form id="app-form">
-    <input id="company" placeholder="Company" required>
-    <input id="role" placeholder="Role" required>
-    <input id="date" type="date" required>
-    <select id="status">
-      <option>Applied</option>
-      <option>Interview</option>
-      <option>Rejected</option>
-      <option>Offer</option>
-    </select>
-    <button type="submit">Add application</button>
-  </form>
+    <form id="app-form">
+      <input id="company" placeholder="Company" required>
+      <input id="role" placeholder="Role" required>
+      <input id="date" type="date" required>
+      <select id="status">
+        <option>Applied</option>
+        <option>Interview</option>
+        <option>Rejected</option>
+        <option>Offer</option>
+      </select>
+      <button type="submit">Add application</button>
+    </form>
 
-  <ul id="app-list"></ul>
+    <div class="filter">
+      <label for="filter">Show:</label>
+      <select id="filter">
+        <option>All</option>
+        <option>Applied</option>
+        <option>Interview</option>
+        <option>Rejected</option>
+        <option>Offer</option>
+      </select>
+    </div>
+
+    <ul id="app-list"></ul>
+    <p id="empty-message">No applications to show yet.</p>
+  </main>
+
   <script src="script.js"></script>
 </body>
 </html>
